@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PAT WIZZAIR Physics Review Quiz - Daily Mastery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>PAT WIZZAIR Physics Test Preparation</h1>
+      <h2>7-Day Mastery Review Quiz</h2>
+    </header>
+
+    <main>
+      <p>
+        Complete the quiz below based on your daily study goals. Select one
+        option for each question.
+      </p>
+
+      <div id="quiz-container">
+        <!-- Quiz questions will be dynamically loaded here by script.js -->
+      </div>
+
+      <button id="submit-btn" onclick="submitQuiz()" style="display: none">
+        Submit Quiz
+      </button>
+
+      <div id="results" style="display: none">
+        <h2>Quiz Results</h2>
+        <p id="score-display"></p>
+      </div>
+
+      <div id="notes-container">
+        <h2>Detailed Notes and Explanations (Why the Answer is Correct)</h2>
+        <div id="notes-content">
+          <p>
+            Submit the quiz above to see detailed explanations and supporting
+            notes from your study materials.
+          </p>
+
+          <!-- Reminder about missing subject -->
+          <div class="note-item warning">
+            <h3>Critical Reminder: Thermodynamics</h3>
+            <p>
+              The materials provided do not contain explicit information
+              regarding gases, states of gases, or the formal Laws of
+              Thermodynamics. This subject is excluded from the quiz but must be
+              studied externally for the PAT WIZZAIR test.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>Study Guide generated from provided source materials.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
